@@ -1,0 +1,3 @@
+{
+  "extends": "@git-borg/config/tsconfig.base.json"
+}

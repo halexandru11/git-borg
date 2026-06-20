@@ -1,0 +1,30 @@
+{
+  "name": "git-borg",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:web": "turbo -F web dev",
+    "dev:server": "turbo -F @git-borg/backend dev",
+    "dev:setup": "turbo -F @git-borg/backend dev:setup",
+    "check": "biome check --write ."
+  },
+  "dependencies": {
+    "@git-borg/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.16",
+    "@git-borg/config": "workspace:*",
+    "turbo": "^2.9.16",
+    "typescript": "catalog:"
+  },
+  "packageManager": "pnpm@10.17.1"
+}
